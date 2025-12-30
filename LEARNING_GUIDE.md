@@ -36,30 +36,18 @@ Welcome to your Kotlin learning journey! This guide will take you from zero to a
 
 ### 1.1 Creating the Project in IntelliJ
 
-**Option A: Using IntelliJ's Ktor Plugin (Recommended)**
+Since you've forked this repository, the project structure is already set up! Let's understand what each file does as we build them out.
+
+> **Note:** IntelliJ IDEA Ultimate has a Ktor project generator plugin, but it's not available in the free Community Edition. This guide uses manual setup, which works in both editions and teaches you more about how the project is structured.
+
+**Open Your Forked Project:**
 
 1. Open IntelliJ IDEA
-2. Go to `File → New → Project`
-3. Select "Ktor" from the generators list (left panel)
-4. Configure:
-   - **Name:** `taskboard`
-   - **Location:** Choose your preferred directory
-   - **Build System:** Gradle Kotlin
-   - **Website:** `com.taskboard`
-   - **Artifact:** `taskboard`
-   - **Ktor Version:** Latest stable (2.x)
-   - **Engine:** Netty
-   - **Configuration:** HOCON file
-5. Add plugins:
-   - `Routing`
-   - `Content Negotiation`
-   - `kotlinx.serialization`
-   - `Static Content`
-6. Click Create
+2. Select **File → Open**
+3. Navigate to your cloned `taskboard-kotlin` folder
+4. Click **OK** and wait for Gradle to sync (you'll see progress in the bottom status bar)
 
-**Option B: Manual Setup**
-
-Create the following files:
+Now let's understand the key configuration files:
 
 #### settings.gradle.kts
 

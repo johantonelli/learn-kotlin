@@ -1,10 +1,10 @@
 # TaskBoard - A Kotlin/Ktor Learning Project
 
-![Version](https://img.shields.io/badge/version-1.0.1-blue.svg)
+![Version](https://img.shields.io/badge/version-1.0.2-blue.svg)
 
 A full-stack Kanban-style task management application built with Kotlin and Ktor. This project serves as a comprehensive learning journey for developers new to Kotlin who want to build modern web applications.
 
-> **Version:** 1.0.1
+> **Version:** 1.0.2
 > See [CHANGELOG.md](./CHANGELOG.md) for version history.
 
 ## What You'll Build
@@ -39,14 +39,14 @@ A fully functional task board application where users can:
 - **ORM:** Exposed (JetBrains' Kotlin SQL library)
 - **Templating:** Kotlinx.html / Thymeleaf
 - **Build Tool:** Gradle with Kotlin DSL
-- **IDE:** IntelliJ IDEA
+- **IDE:** IntelliJ IDEA (Community Edition works great)
 
 ## Prerequisites
 
 Before starting, ensure you have:
 
 - [ ] **JDK 17+** installed ([Download from Oracle](https://www.oracle.com/java/technologies/downloads/))
-- [ ] **IntelliJ IDEA** (Community or Ultimate) ([Download](https://www.jetbrains.com/idea/download/))
+- [ ] **IntelliJ IDEA Community Edition** (free) ([Download](https://www.jetbrains.com/idea/download/))
 - [ ] **Git** for version control
 - [ ] Basic programming knowledge (any language)
 
