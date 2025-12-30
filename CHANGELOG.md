@@ -13,6 +13,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.1] - 2024-12-30
+
+### Changed
+- Updated JDK download link to official Oracle site (oracle.com/java/technologies/downloads)
+
+---
+
 ## [1.0.0] - 2024-12-30
 
 ### Added
