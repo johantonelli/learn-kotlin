@@ -1,0 +1,4 @@
+# Stage 9: Test files will be created here
+# TaskServiceTest.kt - Unit tests for the task service
+# TaskRoutesTest.kt - Integration tests for API routes
+# See LEARNING_GUIDE.md Section 9 for testing strategies

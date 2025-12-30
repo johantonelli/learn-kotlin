@@ -1,0 +1,5 @@
+# Stage 2: Templating.kt will be created here
+# Stage 3: DependencyInjection.kt will be created here
+# Stage 5: Authentication.kt will be created here
+# Stage 8: WebSockets.kt will be created here
+# See LEARNING_GUIDE.md for each implementation
