@@ -1,6 +1,11 @@
 # TaskBoard - A Kotlin/Ktor Learning Project
 
+![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
+
 A full-stack Kanban-style task management application built with Kotlin and Ktor. This project serves as a comprehensive learning journey for developers new to Kotlin who want to build modern web applications.
+
+> **Version:** 1.0.0
+> See [CHANGELOG.md](./CHANGELOG.md) for version history.
 
 ## What You'll Build
 
@@ -45,13 +50,35 @@ Before starting, ensure you have:
 - [ ] **Git** for version control
 - [ ] Basic programming knowledge (any language)
 
-## Quick Start
+## Getting Started
+
+### 1. Fork This Repository
+
+1. Click the **Fork** button at the top right of this page
+2. Name your fork **`taskboard-kotlin`** (this will be your portfolio project)
+3. Clone your fork:
 
 ```bash
-# Clone the repository
 git clone https://github.com/YOUR_USERNAME/taskboard-kotlin.git
 cd taskboard-kotlin
+```
 
+### 2. Open in IntelliJ IDEA
+
+1. Open IntelliJ IDEA
+2. Select **File → Open**
+3. Navigate to your cloned `taskboard-kotlin` folder
+4. Click **OK** and wait for Gradle sync to complete
+
+### 3. Start Learning
+
+1. Open **[LEARNING_GUIDE.md](./LEARNING_GUIDE.md)**
+2. Begin with **Stage 1: Project Setup & Hello Ktor**
+3. Work through each stage, committing your progress as you go
+
+### Quick Run (after completing Stage 1)
+
+```bash
 # Run the application
 ./gradlew run
 
