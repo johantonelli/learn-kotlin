@@ -19,6 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Removed Ktor Plugin instructions (only available in IntelliJ Ultimate)
 - Updated Stage 1 to use manual setup that works with Community Edition
 - Clarified that IntelliJ IDEA Community Edition (free) is recommended
+- Updated Stage 3 to fix incorrectly imported class
 
 ---
 

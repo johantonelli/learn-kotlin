@@ -1077,6 +1077,7 @@ Update `src/main/kotlin/com/taskboard/plugins/Templating.kt`:
 package com.taskboard.plugins
 
 import com.taskboard.models.TaskStatus
+import com.taskboard.models.Task
 import io.ktor.server.application.*
 import io.ktor.server.html.*
 import io.ktor.server.routing.*
@@ -1124,7 +1125,7 @@ private fun FlowContent.boardColumn(
     title: String,
     id: String,
     status: TaskStatus,
-    tasksByStatus: Map<TaskStatus, List<com.taskboard.models.Task>>
+    tasksByStatus: Map<TaskStatus, List<Task>>
 ) {
     val tasks = tasksByStatus[status] ?: emptyList()
 
