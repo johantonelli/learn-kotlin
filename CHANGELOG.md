@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [1.0.2] - 2024-12-30
+## [1.0.2] - 2025-12-30
 
 ### Changed
 - Removed Ktor Plugin instructions (only available in IntelliJ Ultimate)
@@ -23,14 +23,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [1.0.1] - 2024-12-30
+## [1.0.1] - 2025-12-30
 
 ### Changed
 - Updated JDK download link to official Oracle site (oracle.com/java/technologies/downloads)
 
 ---
 
-## [1.0.0] - 2024-12-30
+## [1.0.0] - 2025-12-30
 
 ### Added
 - Initial release of TaskBoard learning project
