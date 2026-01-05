@@ -13,6 +13,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.3] - 2026-01-05
+
+### Fixed
+- Stage 4 DatabaseFactory.kt: Added wildcard import `org.jetbrains.exposed.sql.*` for Exposed SQL functions
+- Stage 4 DatabaseFactory.kt: Fixed HikariConfig property typo `jdbcURL` → `jdbcUrl`
+- Stage 4 DatabaseFactory.kt: Fixed `Tasks.select(Tasks.id).count()` → `Tasks.selectAll().count()` for Exposed 0.45.0 compatibility
+- Stage 4 TaskRepository.kt: Changed `Tasks.selectAll().where { }` to `Tasks.select { }` for Exposed 0.45.0 compatibility
+- Stage 4 TaskRepository.kt: Changed implicit `it` to explicit `row` parameter in lambdas for clarity
+
+---
+
 ## [1.0.2] - 2025-12-30
 
 ### Changed

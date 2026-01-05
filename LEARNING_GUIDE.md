@@ -1296,8 +1296,7 @@ package com.taskboard.database
 
 import com.zaxxer.hikari.HikariConfig
 import com.zaxxer.hikari.HikariDataSource
-import org.jetbrains.exposed.sql.Database
-import org.jetbrains.exposed.sql.SchemaUtils
+import org.jetbrains.exposed.sql.*
 import org.jetbrains.exposed.sql.transactions.transaction
 
 object DatabaseFactory {
@@ -1328,7 +1327,7 @@ object DatabaseFactory {
     ): HikariDataSource {
         val config = HikariConfig().apply {
             this.driverClassName = driverClassName
-            this.jdbcURL = jdbcUrl
+            this.jdbcUrl = jdbcUrl
             this.username = user
             this.password = password
             maximumPoolSize = 10
@@ -1342,7 +1341,7 @@ object DatabaseFactory {
     private fun seedSampleData() {
         transaction {
             // Check if we already have data
-            val existingTasks = Tasks.select(Tasks.id).count()
+            val existingTasks = Tasks.selectAll().count()
             if (existingTasks > 0) return@transaction
 
             // For now, create tasks without user association (we'll add auth later)
@@ -1399,21 +1398,19 @@ class TaskRepository {
 
     fun findAll(): List<Task> = transaction {
         Tasks.selectAll()
-            .map { it.toTask() }
+            .map { row -> row.toTask() }
     }
 
     fun findById(id: String): Task? = transaction {
-        Tasks.selectAll()
-            .where { Tasks.id eq id }
-            .map { it.toTask() }
+        Tasks.select { Tasks.id eq id }
             .singleOrNull()
+            ?.let { row -> row.toTask() }
     }
 
     fun findByStatus(status: TaskStatus): List<Task> = transaction {
-        Tasks.selectAll()
-            .where { Tasks.status eq status.name }
+        Tasks.select { Tasks.status eq status.name }
             .orderBy(Tasks.position)
-            .map { it.toTask() }
+            .map { row -> row.toTask() }
     }
 
     fun create(task: Task): Task = transaction {

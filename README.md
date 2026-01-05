@@ -1,10 +1,10 @@
 # TaskBoard - A Kotlin/Ktor Learning Project
 
-![Version](https://img.shields.io/badge/version-1.0.2-blue.svg)
+![Version](https://img.shields.io/badge/version-1.0.3-blue.svg)
 
 A full-stack Kanban-style task management application built with Kotlin and Ktor. This project serves as a comprehensive learning journey for developers new to Kotlin who want to build modern web applications.
 
-> **Version:** 1.0.2
+> **Version:** 1.0.3
 > See [CHANGELOG.md](./CHANGELOG.md) for version history.
 
 ## What You'll Build
